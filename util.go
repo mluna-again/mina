@@ -45,7 +45,7 @@ func isFilterEvent(msg tea.Msg) bool {
 
 	key := t.String()
 
-	return key != "ctrl+n" && key != "ctrl+p" && key != "enter"
+	return key != "ctrl+n" && key != "ctrl+p" && key != "enter" && key != "up" && key != "down"
 }
 
 func getMenuItems(input []string) map[string]Key {

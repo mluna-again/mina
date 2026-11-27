@@ -144,8 +144,8 @@ func newList(theme theme, items []list.Item) list.Model {
 	l.SetShowStatusBar(false)
 	l.SetShowTitle(false)
 	l.KeyMap.Quit = key.Binding{}
-	l.KeyMap.CursorDown = key.NewBinding(key.WithKeys("ctrl+n"))
-	l.KeyMap.CursorUp = key.NewBinding(key.WithKeys("ctrl+p"))
+	l.KeyMap.CursorDown = key.NewBinding(key.WithKeys("ctrl+n", "down"))
+	l.KeyMap.CursorUp = key.NewBinding(key.WithKeys("ctrl+p", "up"))
 	l.InfiniteScrolling = true
 	l.SetHeight(height)
 	l.SetWidth(width - theme.listItem.GetPaddingLeft() - theme.listItem.GetPaddingRight())
