@@ -7,7 +7,6 @@ import (
 	"os"
 	"strings"
 
-	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 )
 
@@ -35,17 +34,6 @@ func loadInput() ([]string, error) {
 	}
 
 	return filtered, nil
-}
-
-func isFilterEvent(msg tea.Msg) bool {
-	t, ok := msg.(tea.KeyMsg)
-	if !ok {
-		return false
-	}
-
-	key := t.String()
-
-	return key != "ctrl+n" && key != "ctrl+p" && key != "enter" && key != "up" && key != "down"
 }
 
 func getMenuItems(input []string) map[string]Key {
